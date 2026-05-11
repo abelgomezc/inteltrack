@@ -1,0 +1,11 @@
+nombres,apellidos,cedula,alias,fechaNacimiento,nacionalidad,direccion,ciudad,pais,telefono,correo,ocupacion,nivelRiesgo,tieneAntecedentes,esBuscado,notas
+Carlos Eduardo,Ramirez Vega,0912345678,El Chino,1985-03-15,Ecuatoriana,Av. 10 de Agosto N45-23,Quito,Ecuador,0991234567,carlos.ramirez@email.com,Comerciante,MEDIO,true,false,Vinculado a caso 2024-001
+Maria Fernanda,Lopez Gutierrez,0923456789,,1990-07-22,Ecuatoriana,Calle Bolivar 234,Guayaquil,Ecuador,0987654321,mfernanda.lopez@gmail.com,Contadora,BAJO,false,false,
+Jose Antonio,Martinez Cevallos,0934567890,Toño,1978-11-30,Ecuatoriana,Urdesa Central Mz 12,Guayaquil,Ecuador,0976543210,jamartinez@hotmail.com,Empresario,ALTO,true,true,Orden de captura vigente
+Ana Lucia,Paredes Mendoza,0945678901,,1995-05-08,Ecuatoriana,La Mariscal N23-45,Quito,Ecuador,0965432109,analucia.paredes@outlook.com,Abogada,BAJO,false,false,
+Roberto Carlos,Suarez Almeida,0956789012,El Gordo,1982-09-12,Colombiana,Sector La Y,Quito,Ecuador,0954321098,rsuarez@yahoo.com,Transportista,CRITICO,true,true,Antecedentes en Colombia
+Patricia Elena,Castillo Vera,0967890123,,1988-01-25,Peruana,Ciudadela Kennedy,Guayaquil,Ecuador,0943210987,patricia.castillo@gmail.com,Medica,BAJO,false,false,
+Miguel Angel,Herrera Diaz,0978901234,Micky,1975-06-18,Ecuatoriana,Av. Amazonas N34-56,Quito,Ecuador,0932109876,miguel.herrera@empresa.ec,Ingeniero Civil,MEDIO,false,false,Relacion con empresa investigada
+Sandra Patricia,Morales Ruiz,0989012345,,1992-12-03,Ecuatoriana,Urdesa Norte Calle 5,Guayaquil,Ecuador,0921098765,sandramorales@gmail.com,Arquitecta,BAJO,false,false,
+Juan Pablo,Guerrero Santos,0990123456,JP,1980-04-28,Venezolana,La Carolina N12-78,Quito,Ecuador,0910987654,jpguerrero@proton.me,Consultor,ALTO,true,false,Investigacion por lavado
+Carmen Rosa,Villacis Torres,1001234567,,1993-08-14,Ecuatoriana,Samborondon Km 2.5,Samborondon,Ecuador,0909876543,carmen.villacis@hotmail.com,Administradora,BAJO,false,false,

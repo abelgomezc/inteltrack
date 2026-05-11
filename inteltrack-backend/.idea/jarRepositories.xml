@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteRepositoriesConfiguration">
+    <remote-repository>
+      <option name="id" value="sonatype-repository" />
+      <option name="name" value="sonatype-repository" />
+      <option name="url" value="https://artifactoryocp.telconet.ec/artifactory/sonatype-repository/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="libs-prod-virgos" />
+      <option name="name" value="libs-prod-virgos" />
+      <option name="url" value="https://artifactoryocp.telconet.ec/artifactory/libs-prod-virgos" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="libs-test-microservicios" />
+      <option name="name" value="libs-test-microservicios" />
+      <option name="url" value="https://artifactoryocp.telconet.ec/artifactory/libs-test-microservicios" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="libs-prod-microservicios" />
+      <option name="name" value="libs-prod-microservicios" />
+      <option name="url" value="https://artifactoryocp.telconet.ec/artifactory/libs-prod-microservicios" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Maven Central" />
+      <option name="url" value="https://repo1.maven.org/maven2/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Maven Central repository" />
+      <option name="url" value="https://repo1.maven.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="java-net-repo" />
+      <option name="name" value="java-net-repo" />
+      <option name="url" value="https://artifactoryocp.telconet.ec/artifactory/java-net-repo/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="maven-central" />
+      <option name="name" value="maven-central" />
+      <option name="url" value="https://artifactoryocp.telconet.ec/artifactory/maven-central/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="libs-test-virgos" />
+      <option name="name" value="libs-test-virgos" />
+      <option name="url" value="https://artifactoryocp.telconet.ec/artifactory/libs-test-virgos" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="maven-central2" />
+      <option name="name" value="maven-central2" />
+      <option name="url" value="https://artifactoryocp.telconet.ec/artifactory/maven-central2/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="spring-repo" />
+      <option name="name" value="spring-repo" />
+      <option name="url" value="https://artifactoryocp.telconet.ec/artifactory/spring-repo/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss.community" />
+      <option name="name" value="JBoss Community repository" />
+      <option name="url" value="https://repository.jboss.org/nexus/content/repositories/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss-repo" />
+      <option name="name" value="jboss-repo" />
+      <option name="url" value="https://artifactoryocp.telconet.ec/artifactory/jboss-repo/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="spring-milestones" />
+      <option name="name" value="Spring Milestones" />
+      <option name="url" value="http://repo.spring.io/milestone" />
+    </remote-repository>
+  </component>
+</project>
